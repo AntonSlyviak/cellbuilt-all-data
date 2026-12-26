@@ -2,8 +2,6 @@
 
 A data-dense watch face for the Garmin fēnix 7 Pro (47 mm), made for its reflective MIP screen.
 
-[Українською](README.uk.md)
-
 ![Design preview](preview.png)
 
 *Design mockup with sample data.*
