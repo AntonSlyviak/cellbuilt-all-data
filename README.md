@@ -34,6 +34,8 @@ Touch and hold a field or an arc to open its widget. Garmin does not pass short 
 Open them on the watch, from the watch face menu:
 
 - text colours: hours, minutes, seconds, date, values;
+- **Icons**: one color for all icons, or automatic;
+- **Grid**: color of the grid lines, or off;
 - **Bottom field**: New York time, next event, resting heart rate, battery days, VO2 max, 5K and 10K prediction, Pulse Ox, solar;
 - **Side arcs**: what each arc shows, or off;
 - **Arc colors**: one color for all arcs, a color for each, or automatic.
