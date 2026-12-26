@@ -2,9 +2,13 @@
 
 A data-dense watch face for the Garmin fēnix 7 Pro (47 mm), made for its reflective MIP screen.
 
-![Design preview](preview.png)
+<img src="screenshot.png" alt="Cellbuilt All Data with cyan icons on a fēnix 7 Pro" width="360">
 
-*Design mockup with sample data.*
+*Simulator screenshot with test data and cyan icons.*
+
+<img src="preview.png" alt="Default colors" width="260">
+
+*Mockup of the default colors with sample data.*
 
 ## Install
 
